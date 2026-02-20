@@ -1,0 +1,29 @@
+# Секреты и переменные окружения — НИКОГДА не коммитить!
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Vercel (токены, конфиг авторизации)
+.vercel
+
+# Зависимости
+node_modules/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+npm-debug.log*
+.npm
+
+# IDE / редакторы (могут содержать пути, настройки)
+.idea/
+.vscode/
+*.swp
+*.swo
